@@ -36,7 +36,7 @@ add_subdirectory(external/SDL_ttf EXCLUDE_FROM_ALL)
 set(SDLIMAGE_VENDORED ON)
 set(SDLIMAGE_ANI OFF) # Settings for supported image formats, enable as needed to minimize compile time
 set(SDLIMAGE_AVIF OFF)
-set(SDLIMAGE_BMP OFF)
+set(SDLIMAGE_BMP ON)
 set(SDLIMAGE_GIF ON)
 set(SDLIMAGE_JPG ON)
 set(SDLIMAGE_JXL OFF)
