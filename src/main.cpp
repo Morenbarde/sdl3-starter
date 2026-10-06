@@ -1,13 +1,22 @@
 #include <iostream>
 
-#include "starter.h"
+#include "render_view.h"
+#include "event_manager.h"
 
 int main() {
 
+    bool running = true;
 
-    Starter start;
+    EventManager manager;
 
-    std::cout << start.say_hello() << std::endl;
+    RenderView view = RenderView();
+    view.init();
+
+    while(running) {
+        manager.pollEvents(running);
+        // Update App Here
+        view.update();
+    }
 
     return 0;
 }

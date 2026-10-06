@@ -26,7 +26,7 @@ make
 
 To run the project, run the generated executable. By default, this will be the project name defined in the CMakeLists.txt file. As is, this will be:
 ```
-./sdl3-starter
+./bin/sdl3-starter
 ```
 
 If any files are added to the source directory, cmake needs to be run again to detect them. This can be done from the build directory.
